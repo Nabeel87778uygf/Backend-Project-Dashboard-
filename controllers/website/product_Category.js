@@ -8,7 +8,8 @@ exports.getCategories = async (req, res) => {
 
         const categories = await ProductCategory.findAll({
             where: {
-                is_deleted: 0
+                is_deleted: 0,
+                status: 1,
             },
             order: [['id', 'DESC']]
         });

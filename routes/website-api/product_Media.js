@@ -4,20 +4,20 @@ const {
     ProductMediaSiteController
 } = require("../../controllers");
 
-// Get All Product MediaSiteController
-router.get("/", ProductMediaSiteController.getAllProductMedia);
+// Get All Product 
+router.get("/", ProductMediaSiteController.getAllProduct);
 
-// Get Single Product Media
-router.get("/:id", ProductMediaSiteController.getProductMediaById);
+// Get Single Product
+router.get("/:id", ProductMediaSiteController.getProductById);
 
-// Create Product Media
-router.post("/", ProductMediaSiteController.createProductMedia);
+// Create Product 
+router.post("/", ProductMediaSiteController.createProduct);
 
-// Update Product Media
-router.put("/:id", ProductMediaSiteController.updateProductMedia);
+// Update Product 
+router.put("/:id", ProductMediaSiteController.updateProduct);
 
-// Delete Product Media
-router.delete("/:id", ProductMediaSiteController.deleteProductMedia);
+// Delete Product
+router.delete("/:id", ProductMediaSiteController.deleteProduct);
 
 
 module.exports = router; 

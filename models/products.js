@@ -31,22 +31,23 @@ const Products = sequelize.define('products', {
         allowNull: false
     },
 
-    is_Applied: {
+    // Admin approval status
+    is_Approved: {
         type: DataTypes.TINYINT,
         allowNull: false,
-        defaultValue: 0
+        defaultValue: 0 // 0 = Pending, 1 = Approved
     },
 
     status: {
         type: DataTypes.TINYINT,
         allowNull: false,
-        defaultValue: 1
+        defaultValue: 1 // 0 means inActive and 1 means active
     },
 
     isDenied: {
         type: DataTypes.TINYINT,
         allowNull: false,
-        defaultValue: 0
+        defaultValue: 0 // 0 = Not Denied, 1 = Denied
     },
 
     user_ID: {

@@ -7,7 +7,10 @@ const ProfileController = require("./admin/profile")
 const RbacController = require('./admin/rbac')
 const SettingController = require('./admin/setting')
 
-
+// Website Controllers
+const ProductCategorySiteController = require('./website/product_Category');
+const ProductMediaSiteController = require('./website/product_Media');
+const ProductSiteController = require('./website/products');
 
 // WEBSITE APIs Controller
 // const SiteApiLoginController = require('./site-api/login')
@@ -22,9 +25,6 @@ const SettingController = require('./admin/setting')
 // const SiteApiResultController = require('./site-api/result')
 // const SiteApiWarningController = require('./site-api/warning')
 // const SiteApiTouristController = require('./site-api/tourist')
-const ProductCategorySiteController = require('./website/product_Category');
-const ProductMediaSiteController = require('./website/product_Media');
-const ProductSiteController = require('./website/products');
 
 
 
@@ -52,7 +52,11 @@ module.exports = {
     // SiteApiResultController,
     // SiteApiWarningController,
     // SiteApiTouristController,
-    ProductCategorySiteController: require("./website/product_Category"),
-    ProductMediaSiteController: require("./website/product_Media"),
-    ProductsSiteController: require("./website/products"),
+
+    /** Website API Controllers */
+    ProductCategorySiteController,
+    ProductMediaSiteController,
+    ProductSiteController
+
+
 };

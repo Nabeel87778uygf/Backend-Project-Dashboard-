@@ -1,11 +1,18 @@
 const Products = require('../../models/products');
+const ProductMedia = require('../../models/product_Media');
 
 // Get All Products
-
 exports.getProducts = async (req, res) => {
     try {
 
         const products = await Products.findAll({
+            include: [
+                {
+                    model: ProductMedia,
+                    as: "product_media"
+                }
+            ],
+
             order: [['id', 'DESC']]
         });
 
@@ -32,7 +39,15 @@ exports.getProductById = async (req, res) => {
 
     try {
 
-        const product = await Products.findByPk(req.params.id);
+        const product = await Products.findByPk(req.params.id, {
+
+            include: [
+                {
+                    model: ProductMedia,
+                    as: "product_media"
+                }
+            ],
+        })
 
         if (!product) {
 
@@ -90,7 +105,7 @@ exports.createProduct = async (req, res) => {
             categories_id,
             price,
             user_ID,
-            is_Applied: 0,
+            is_Approved: 0,
             status: 1,
             isDenied: 0
 
