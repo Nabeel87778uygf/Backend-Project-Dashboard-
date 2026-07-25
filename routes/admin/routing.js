@@ -17,6 +17,7 @@ const login = require('./login'),
     rbac = require('./rbac'),
     page = require('./page'),
     department = require('./department'),
+    product = require('./products'),
     downloadImageFromUrl = require('./download-image-from-url');
 
 
@@ -33,6 +34,7 @@ router.use(`${baseUrl}/rbac`, isAdminAuth, rbac);
 router.use(`${baseUrl}/profile`, isAdminAuth, profile);
 router.use(`${baseUrl}/page`, isAdminAuth, page);
 router.use(`${baseUrl}/department`, isAdminAuth, department);
+router.use(`${baseUrl}/product`, isAdminAuth, product);
 router.use(`${baseUrl}/download-image-from-url`, downloadImageFromUrl);
 
 module.exports = router;

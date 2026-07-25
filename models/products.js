@@ -2,6 +2,8 @@ const sequelize = require('../config/dbconfig');
 const Sequelize = require('sequelize');
 const { DataTypes } = Sequelize;
 
+// const ProductCategory = require('./product_Category'); // import after define
+
 const Products = sequelize.define('products', {
 
     id: {
@@ -58,5 +60,14 @@ const Products = sequelize.define('products', {
 }, {
     freezeTableName: true
 });
+
+
+// ✅ Add association here
+
+
+// Products.belongsTo(ProductCategory, {
+//     foreignKey: 'categories_id',
+//     as: 'productCategory'
+// });
 
 module.exports = Products;

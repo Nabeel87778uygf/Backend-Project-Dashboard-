@@ -74,6 +74,7 @@ exports.getProductById = async (req, res) => {
 // Create Product Media
 exports.createProduct = async (req, res) => {
 
+    console.log("✅ POST /api/product-media HIT");
     try {
 
         const {

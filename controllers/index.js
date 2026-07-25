@@ -12,6 +12,9 @@ const ProductCategorySiteController = require('./website/product_Category');
 const ProductMediaSiteController = require('./website/product_Media');
 const ProductSiteController = require('./website/products');
 
+// Admin Panel Controllers
+const ProductController = require('./admin/products');
+
 // WEBSITE APIs Controller
 // const SiteApiLoginController = require('./site-api/login')
 // const SiteApiHomeController = require('./site-api/home')
@@ -38,6 +41,7 @@ module.exports = {
     ProfileController,
     RbacController,
     SettingController,
+    ProductController,
 
     /**Site Apis Controllers */
     // SiteApiLoginController,

@@ -35,8 +35,6 @@ const ProductCategory = sequelize.define('product_category', {
 
 
 // Relationships (One Category -> Many Products)
-
-
 ProductCategory.hasMany(Products, {
     foreignKey: 'categories_id',
     as: 'products'

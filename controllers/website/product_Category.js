@@ -1,4 +1,5 @@
-const ProductCategory = require('../../models/product_Category');
+const ProductCategory = require('../../models/product_category');
+
 
 // Get All Categories
 
